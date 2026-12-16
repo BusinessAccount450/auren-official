@@ -1,0 +1,6 @@
+{
+  "name": "AUREN",
+  "description": "International luxury creative studio specializing in website architecture, brand identity, and bespoke streetwear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
